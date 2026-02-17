@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AstroVision | Zodiac Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🔮 AstroVision</h1>
+        <p>Discover your Zodiac Sign</p>
+
+        <form id="astroForm">
+            <div class="row">
+                <input type="text" id="fname" placeholder="First Name" required>
+                <input type="text" id="lname" placeholder="Surname" required>
+            </div>
+
+            <div class="row">
+                <input type="number" id="day" placeholder="Day (1-31)" min="1" max="31" required>
+                <input type="number" id="month" placeholder="Month (1-12)" min="1" max="12" required>
+                <input type="number" id="year" placeholder="Birth Year" required>
+            </div>
+
+            <button type="submit">Reveal My Zodiac ✨</button>
+        </form>
+
+        <div class="result" id="resultBox">
+            <p id="userName"></p>
+            <p>Your Zodiac Sign is</p>
+            <h2 id="zodiacSign"></h2>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
